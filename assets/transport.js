@@ -18,7 +18,10 @@ const places={
  sathorn:'Sathorn Pier, Bangkok, Thailand',
  taksin:'BTS Saphan Taksin Station, Bangkok, Thailand',
  copper:'Copper Beyond Buffet Gaysorn Amarin Bangkok, Thailand',
- chatuchak:'Chatuchak Weekend Market, Bangkok, Thailand'
+ chatuchak:'Chatuchak Weekend Market, Bangkok, Thailand',
+ velaa:'Velaa Sindhorn Village, 87 Langsuan Road, Bangkok, Thailand',
+ eathai:'Eathai Central Embassy, 1031 Phloen Chit Road, Bangkok, Thailand',
+ roast:'ROAST CentralWorld, Bangkok, Thailand'
 };
 const days=[
  {title:'12/23（三）｜機場 → 飯店 → 聖誕商圈',subtitle:'第一天以接機、入住及步行為主',legs:[
@@ -26,20 +29,25 @@ const days=[
   {a:'hotel',b:'central',name:'飯店 → CentralWorld',mode:'walking',icon:'🚶',label:'步行',time:'約 12–18 分鐘',note:'從 Langsuan 往 Chit Lom／Ratchaprasong，部分路段可使用空中步道；推車注意電梯與出入口。'},
   {a:'central',b:'hotel',name:'CentralWorld → 飯店',mode:'walking',icon:'🚶',label:'步行或短程 Grab',time:'步行約 12–18 分鐘',note:'聖誕人潮多，若孩子睡著或下雨就叫車，不必硬走。'}
  ]},
- {title:'12/24（四）｜Safari World 包車日',subtitle:'盡量同車往返，省去轉乘與等待',legs:[
-  {a:'hotel',b:'safari',name:'飯店 → Safari World',mode:'driving',icon:'🚐',label:'包車／預約專車',time:'約 60–100 分鐘',note:'08:00 左右出發；預留塞車及園區入場時間，確認是否需兒童安全座椅。'},
-  {a:'safari',b:'hotel',name:'Safari World → 飯店',mode:'driving',icon:'🚐',label:'原車接回',time:'約 60–110 分鐘',note:'建議與司機約定 15:00–15:30 接送位置；門票與園區 Safari Park 車輛另確認。'}
- ]},
- {title:'12/25（五）｜船麵 → Siam → 按摩 → 聖誕市集',subtitle:'上午跨區 Grab；中午搭 BTS；午後回飯店分流',legs:[
-  {a:'hotel',b:'noodles',name:'飯店 → 船麵 Baan Kuay Tiew Ruathong',mode:'driving',icon:'🚗',label:'Grab',time:'約 20–45 分鐘',note:'餐廳在勝利紀念碑一帶，帶孩子直接叫車較省力。'},
-  {a:'noodles',b:'siam',name:'船麵 → Siam Discovery',mode:'transit',icon:'🚆',label:'BTS 空鐵（推薦）',time:'含步行約 20–35 分鐘',note:'步行到 BTS Victory Monument，搭 Sukhumvit Line 往 Kheha 方向 3 站至 Siam；再步行到 Siam Discovery。怕熱可改 Grab。'},
-  {a:'siam',b:'hotel',name:'Siam 商圈 → 飯店',mode:'transit',icon:'🚆',label:'BTS 1 站＋步行',time:'約 15–25 分鐘',note:'從 Siam 搭 Sukhumvit Line 往 Kheha 方向 1 站到 Chit Lom，步行約 5–10 分鐘回飯店；有購物袋可 Grab。'},
-  {a:'hotel',b:'diora',name:'飯店 → DIORA Langsuan',mode:'walking',icon:'🚶',label:'步行／短程叫車',time:'約 10–20 分鐘',note:'按摩時爸爸和孩子可留在飯店；請以地址導航確認 DIORA 門口位置。'},
-  {a:'hotel',b:'one',name:'飯店 → One Bangkok 聖誕市集',mode:'driving',icon:'🚗',label:'Grab（推薦）',time:'約 15–35 分鐘',note:'一家四口晚間外出，Grab 最少轉乘；出發前查看當日聖誕活動與人潮。'},
-  {a:'one',b:'hotel',name:'One Bangkok → 飯店',mode:'driving',icon:'🚗',label:'Grab',time:'約 15–35 分鐘',note:'19:00 左右返飯店；若孩子累了可直接跳過這站。'}
+ {title:'12/24（四）｜08:30 豐泰包車 Safari World＋晚餐候補',subtitle:'7 人座 Fortuner，08:30 接；回飯店後才決定要不要再出門',legs:[
+  {a:'hotel',b:'safari',name:'08:30 Sindhorn Midtown → Safari World',mode:'driving',icon:'🚐',label:'豐泰 7 人座 Fortuner',time:'約 60–100 分鐘',note:'08:30 飯店上車；10 小時包車至 18:30。確認車上兒童座椅、票券與原車是否可進 Safari Park。'},
+  {a:'safari',b:'hotel',name:'Safari World → 飯店（預計約18:00前後）',mode:'driving',icon:'🚐',label:'原車接回',time:'約 60–110 分鐘',note:'依小孩體力安排約 16:00–16:30 離園。包車超時 NT$150／小時，另有司機小費；回飯店後再另行出門，不假設包車可加市區停靠點。'}
  ],alternate:[
-  {a:'hotel',b:'iconsiam',name:'若改去 ICONSIAM（取代 One Bangkok）',mode:'driving',icon:'🚗',label:'Grab',time:'約 25–55 分鐘',note:'河畔聖誕夜景可替換 One Bangkok，不建議同晚跑兩處；回程同樣叫車。'},
-  {a:'hotel',b:'copper',name:'若改吃 Copper Beyond Buffet',mode:'walking',icon:'🚶',label:'步行',time:'約 10–20 分鐘',note:'Gaysorn Amarin 鄰近 CentralWorld；要吃就取代船麵，不要另外塞進去。'}
+  {a:'hotel',b:'velaa',name:'18:30 晚餐候補：Velaa Sindhorn Village',mode:'walking',icon:'🌿',label:'步行／短程Grab',time:'約 10–20 分鐘',note:'如果車上補眠、有精神再出門；可吃飯和買隔天早餐。'},
+  {a:'hotel',b:'eathai',name:'18:30 晚餐候補：Eathai Central Embassy',mode:'driving',icon:'🍛',label:'Grab',time:'約 10–25 分鐘',note:'室內泰國料理選擇多，也適合買小點心。'},
+  {a:'hotel',b:'roast',name:'晚餐候補：ROAST CentralWorld',mode:'walking',icon:'☕',label:'步行',time:'約 12–18 分鐘',note:'想吃西式早午餐風格料理時可選，無需去 Thonglor。'}
+ ]},
+ {title:'12/25（五）｜船麵 → Siam → 飯店休息 → 聖誕市集 → 晚上按摩',subtitle:'下午全家回飯店休息，逛完 One Bangkok 後媽媽再去 DIORA',legs:[
+  {a:'hotel',b:'noodles',name:'飯店 → 船麵',mode:'driving',icon:'🚗',label:'Grab',time:'約 20–45 分鐘',note:'勝利紀念碑附近；小孩一同前往。'},
+  {a:'noodles',b:'siam',name:'船麵 → Siam Discovery',mode:'transit',icon:'🚆',label:'BTS 三站＋步行',time:'約 20–35 分鐘',note:'Victory Monument 往 Kheha 方向到 Siam，再步行逛街。'},
+  {a:'siam',b:'hotel',name:'Siam → 飯店（15:30小休息）',mode:'transit',icon:'🚆',label:'BTS 一站＋步行',time:'約 15–25 分鐘',note:'Siam → Chit Lom；回飯店喝水休息。'},
+  {a:'hotel',b:'one',name:'飯店 → One Bangkok 聖誕市集',mode:'driving',icon:'🚗',label:'Grab',time:'約 15–35 分鐘',note:'全家 17:00 左右出發，逛市集和吃晚餐。'},
+  {a:'one',b:'hotel',name:'One Bangkok → 飯店（全家）',mode:'driving',icon:'🚗',label:'Grab',time:'約 15–35 分鐘',note:'預計 19:30–20:00 回到飯店，爸爸陪孩子洗澡睡覺。'},
+  {a:'hotel',b:'diora',name:'飯店 → DIORA（媽媽20:30預約）',mode:'walking',icon:'🚶',label:'步行',time:'約 10–20 分鐘',note:'預約 20:30～22:00 的 90 分鐘療程；須確認空位。'},
+  {a:'diora',b:'hotel',name:'DIORA → 飯店',mode:'walking',icon:'🚶',label:'步行／短程叫車',time:'約 10–20 分鐘',note:'媽媽按摩後夜間回飯店。'}
+ ],alternate:[
+  {a:'hotel',b:'iconsiam',name:'替換 One Bangkok：ICONSIAM',mode:'driving',icon:'🚗',label:'Grab',time:'約 25–55 分鐘',note:'要趕上晚間按摩，需早點返回。'},
+  {a:'hotel',b:'copper',name:'Copper Buffet 可替換午餐',mode:'walking',icon:'🚶',label:'步行',time:'約 10–20 分鐘',note:'需預約，只取代一餐，別額外加塞。'}
  ]},
  {title:'12/26（六）｜脆皮豬 → 河濱恐龍／夜市',subtitle:'兩個主要景點同區域，直接叫車最輕鬆',legs:[
   {a:'hotel',b:'joe',name:'飯店 → Mr. Joe 脆皮豬',mode:'driving',icon:'🚗',label:'Grab',time:'約 25–55 分鐘',note:'前往 Thanon Chan 的指定地址，午餐時段留意塞車。'},
