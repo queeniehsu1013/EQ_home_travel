@@ -1,0 +1,13 @@
+/* Bangkok itinerary typography: +1–2px, desktop and mobile.
+   Scoped to this page’s day-by-day section only; other trips stay unchanged. */
+#itinerary .day-poster p { font-size: 14px; }
+#itinerary .day-header span { font-size: 14px; }
+#itinerary .event-time { font-size: 13px; }
+#itinerary .event-title { font-size: 16px; line-height: 1.55; }
+#itinerary .event-desc { font-size: 14px; line-height: 1.7; }
+#itinerary .event-actions .mini-link { font-size: 13px; }
+#itinerary .optional { font-size: 12px; }
+#itinerary .day-tab span { font-size: 12px; }
+@media (max-width: 520px) {
+  #itinerary .day-tab span { font-size: 11px; }
+}
