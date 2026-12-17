@@ -1,0 +1,25 @@
+/* Bangkok flight ticket panels — scoped to Bangkok page. */
+.flight-section{margin-top:24px}
+.flight-section-heading{margin-bottom:13px}
+.flight-section-heading h3{font-size:21px;margin:4px 0 5px;color:var(--forest)}
+.flight-section-heading p{font-size:13px;color:var(--muted);margin:0 0 16px}
+.flight-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.flight-ticket{padding:18px 20px;background:var(--paper);border:1px solid var(--border);border-radius:19px;box-shadow:0 8px 28px #35574309}
+.flight-ticket-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;padding-bottom:13px;border-bottom:1px dashed #d8d7cb}
+.flight-direction{color:var(--forest);font-size:13px;font-weight:800}
+.flight-ticket-top strong{font-size:13px;color:#6b5387}
+.flight-times{display:grid;grid-template-columns:minmax(0,1fr) minmax(75px,.65fr) minmax(0,1fr);gap:7px;align-items:center;padding:14px 0}
+.flight-airport{display:flex;flex-direction:column;gap:2px;min-width:0}
+.flight-airport strong{font-size:26px;line-height:1.2;letter-spacing:-.5px;font-variant-numeric:tabular-nums;color:var(--ink)}
+.flight-airport span{font-size:15px;font-weight:800;color:var(--forest)}
+.flight-airport small{color:var(--muted);font-size:11px;line-height:1.35}
+.flight-airport.end{text-align:right;align-items:end}
+.flight-duration{text-align:center;min-width:0;color:var(--muted)}
+.flight-duration span{font-size:11px;white-space:nowrap}
+.flight-duration small{font-size:10px}
+.flight-line{color:#937caa;display:flex;align-items:center;gap:5px}
+.flight-line::before,.flight-line::after{content:"";flex:1;height:1px;background:#d7cde1}
+.flight-meta{display:flex;flex-wrap:wrap;gap:7px;border-top:1px dashed #d8d7cb;padding-top:12px}
+.flight-meta span{font-size:11px;padding:4px 9px;border-radius:16px;background:var(--lav);color:#68597b}
+@media(max-width:780px){.flight-grid{grid-template-columns:1fr}}
+@media(max-width:400px){.flight-ticket{padding:14px}.flight-airport strong{font-size:23px}.flight-duration span{font-size:10px}.flight-airport small{font-size:10px}}
