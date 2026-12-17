@@ -3,8 +3,8 @@ window.EQ_TRIP = {
   title: '曼谷，聖誕節見！',
   days: [
     { date:'12/23',weekday:'三', short:'抵達', title:'初見曼谷，遇見聖誕夜', subtitle:'CentralWorld · 抹茶 · 聖誕燈飾',tone:'easy',toneLabel:'輕鬆啟程',illustration:'🎄',intro:'第一天以入住、拍聖誕樹與慢慢享受百貨商圈為主。',events:[
-      {time:'09:45',title:'桃園出發',desc:'TPE 桃園機場第二航廈起飛；提前準備小孩零食與薄外套。',emoji:'✈️'},
-      {time:'下午',title:'入境與入住飯店',desc:'抵達 BKK 後通關領行李，搭車前往 Sindhorn Midtown；依實際抵達時間休息。',emoji:'🏨',place:'Sindhorn Midtown Hotel Bangkok'},
+      {time:'09:45–12:50',title:'長榮 BR201｜桃園 T2 → 曼谷 BKK',desc:'09:45 臺灣桃園國際機場第二航廈起飛；12:50 曼谷素萬那普機場抵達（當地時間）。飛行 4 小時 5 分，經濟艙、波音 777-300ER。台灣與曼谷相差 1 小時。',emoji:'✈️'},
+      {time:'13:00 起',title:'BKK 入境、領行李及前往飯店',desc:'BR201 預定 12:50 抵達。完成入境、領行李後搭車前往 Sindhorn Midtown；實際抵達飯店時間依機場及路況調整。',emoji:'🏨',place:'Sindhorn Midtown Hotel Bangkok'},
       {time:'17:00',title:'CentralWorld 聖誕散步',desc:'拍聖誕樹、逛百貨、吃晚餐；人多時不勉強久留。',emoji:'🎄',place:'CentralWorld Bangkok'},
       {time:'順路',title:'Sanji Matcha Bar',desc:'有空再喝一杯抹茶拿鐵，不必特地繞路。',emoji:'🍵',place:'Sanji Matcha Bar CentralWorld Bangkok',optional:true},
       {time:'20:00',title:'回飯店休息',desc:'保留體力，準備明天的動物探險。',emoji:'🌙'}
@@ -41,7 +41,7 @@ window.EQ_TRIP = {
     {date:'12/27',weekday:'日',short:'回家',title:'裝滿回憶，慢慢回家',subtitle:'早餐 · 退房 · BKK 機場',tone:'easy',toneLabel:'輕鬆回程',illustration:'✈️',intro:'不安排景點，交通抓寬鬆，早點到機場準備回台灣。',events:[
       {time:'08:00–09:30',title:'飯店早餐（可選加購）／整理行李',desc:'唯一考慮加購飯店早餐的一天；Bangkok’78 官網公布每日 06:30～11:00 提供早餐，價格及兒童收費依訂房與現場規定確認。',emoji:'🧳'},
       {time:'11:00',title:'退房，前往 BKK',desc:'視車況調整；國際線以起飛前約 3 小時到機場為目標。',emoji:'🚗',place:'Suvarnabhumi Airport Bangkok'},
-      {time:'16:05',title:'從曼谷飛回桃園',desc:'旅程結束，下一趟見。',emoji:'✈️'}
+      {time:'16:05–20:40',title:'長榮 BR076｜曼谷 BKK → 桃園 T2',desc:'16:05 曼谷素萬那普機場起飛，20:40 抵達臺灣桃園國際機場第二航廈（各地當地時間）。飛行 3 小時 35 分，經濟艙、波音 777-300ER。',emoji:'✈️'}
     ]}
   ],
   categories:[
