@@ -43,8 +43,8 @@ const days=[
   {a:'iconsiam',b:'hotel',name:'ICONSIAM → 飯店',mode:'driving',icon:'🚗',label:'Grab',time:'約30–70分鐘',note:'依 DIORA 實際預約時段調整返程。'},
   {a:'hotel',b:'diora',name:'飯店 → DIORA',mode:'walking',icon:'🚶',label:'步行',time:'約10–20分鐘',note:'媽媽夜間按摩；時段需預約確認。'}
  ]},
- {title:'12/26（六）｜CentralWorld 寶可夢／ROAST → Jurassic World → Asiatique',subtitle:'先確定寶可夢分流時段，再接侏羅紀及河畔晚餐',legs:[
-  {a:'hotel',b:'central',name:'飯店 → CentralWorld',mode:'walking',icon:'🚶',label:'步行',time:'約12–18分鐘',note:'提早確認 Pokémon Center 六樓入場整理券。'},
+ {title:'12/26（六）｜ROAST 早午餐 → 寶可夢 → Jurassic World → Asiatique',subtitle:'10:00 先吃 ROAST，接著去 CentralWorld 六樓寶可夢，再依入場情況前往 Asiatique',legs:[
+  {a:'hotel',b:'central',name:'飯店 → CentralWorld',mode:'walking',icon:'🚶',label:'步行',time:'約12–18分鐘',note:'10:00 先到 ROAST 吃早午餐，之後上六樓 Pokémon Center；若需整理券則依現場規定。'},
   {a:'central',b:'asiatique',name:'CentralWorld → Asiatique',mode:'driving',icon:'🚗',label:'Grab',time:'約30–60分鐘',note:'依寶可夢實際入場時間調整出發。'},
   {a:'asiatique',b:'jurassic',name:'Asiatique → Jurassic World',mode:'walking',icon:'🚶',label:'園區內步行',time:'約3–10分鐘',note:'確認入場票券時間。'},
   {a:'asiatique',b:'hotel',name:'Asiatique → 飯店',mode:'driving',icon:'🚗',label:'Grab',time:'約25–60分鐘',note:'晚餐後直接回飯店。'}
