@@ -20,23 +20,22 @@ window.EQ_TRIP = {
       {time:'替代',title:'Central Embassy · Eathai 泰國美食',desc:'孩子精神很好才去：在有冷氣的 Eathai 吃各式泰國菜、看看伴手禮；也可順便逛百貨。',emoji:'🍽️',place:'Eathai Central Embassy Bangkok',optional:true},
       {time:'替代',title:'ROAST CentralWorld 分店',desc:'妳先前收藏的 ROAST，不必專程跑 Thonglor；想吃西式晚餐時可取代其他晚餐選項。',emoji:'☕',place:'ROAST CentralWorld Bangkok',optional:true}
     ]},
-    {date:'12/25',weekday:'五',short:'聖誕',title:'全家過聖誕，媽媽晚上按摩',subtitle:'船麵 · Siam · One Bangkok · 夜間 DIORA',tone:'medium',toneLabel:'先親子、後按摩',illustration:'🎁',intro:'白天全家同行，晚上逛 One Bangkok 聖誕市集。回飯店後，媽媽再單獨到 DIORA 按摩，爸爸陪小孩休息。',events:[
-      {time:'09:00',title:'飯店附近自由早餐',desc:'房價不含早餐；找附近咖啡店、麵包店或便利商店，睡飽再慢慢出門。',emoji:'☀️'},
-      {time:'11:00',title:'Baan Kuay Tiew Ruathong 船麵',desc:'勝利紀念碑附近；小孩可詢問不辣、清淡的湯底選項。',emoji:'🍜',place:'Baan Kuay Tiew Ruathong 1/7 Thanon Ratchawithi Bangkok'},
-      {time:'12:30–15:30',title:'Siam Square & Siam Discovery',desc:'找泰國設計小物、Gentlewoman 包包、鞋子、ODS 選物，途中可喝抹茶；逛累隨時提早離開。',emoji:'👜',place:'Siam Discovery Bangkok'},
-      {time:'15:30–16:30',title:'全家回飯店小休息',desc:'讓孩子喝水、換衣服、休息，再出發過聖誕。',emoji:'🏨',place:'Sindhorn Midtown Hotel Bangkok'},
-      {time:'17:00–19:00',title:'One Bangkok 聖誕市集＋晚餐',desc:'One Bangkok Park 市集 12/25 最後一天，The Storeys Square 市集仍持續；看燈飾、逛設計小物，孩子累就提早回去。',emoji:'✨',place:'One Bangkok'},
-      {time:'19:30–20:00',title:'全家回 Sindhorn Midtown',desc:'爸爸帶孩子洗澡、睡覺，媽媽準備出門按摩。',emoji:'🏨',place:'Sindhorn Midtown Hotel Bangkok'},
-      {time:'20:30–22:00',title:'DIORA Langsuan · 媽媽按摩',desc:'建議先預約 90 分鐘；是否有 12/25 20:30 空位須官方確認。步行或短程叫車返回飯店。',emoji:'💆‍♀️',place:'DIORA Langsuan 36 Soi Langsuan Bangkok'},
-      {time:'替代',title:'ICONSIAM 河岸燈飾',desc:'若想以河景＋聖誕樹為主，可替換 One Bangkok；不建議同晚跑兩處。',emoji:'🌟',place:'ICONSIAM Bangkok',optional:true}
+    {date:'12/25',weekday:'五',short:'河岸聖誕',title:'船麵、Siam、ICONSIAM',subtitle:'船麵 · Siam · 河岸燈飾 · 夜間 DIORA',tone:'medium',toneLabel:'不回飯店午休',illustration:'🎄',intro:'取消 One Bangkok。上午船麵，下午 Siam 購物後直接前往 ICONSIAM 欣賞河岸燈飾，晚上回飯店後媽媽再去 DIORA。',events:[
+      {time:'09:00',title:'自由早餐',desc:'飯店不含早餐，可選附近咖啡廳或便利商店。',emoji:'☕'},
+      {time:'11:00',title:'Baan Kuay Tiew Ruathong 船麵',desc:'勝利紀念碑附近，幫孩子挑不辣餐點。',emoji:'🍜',place:'Baan Kuay Tiew Ruathong 1/7 Thanon Ratchawithi Bangkok'},
+      {time:'12:30–15:00',title:'Siam Square／Siam Discovery',desc:'ODS 文創、Gentlewoman、鞋包與抹茶；下午不回飯店。',emoji:'👜',place:'Siam Discovery Bangkok'},
+      {time:'15:00–16:00',title:'前往 ICONSIAM',desc:'Grab 或依路況改搭大眾運輸，預留節慶車潮。',emoji:'🚗',place:'ICONSIAM Bangkok'},
+      {time:'16:00–19:00',title:'ICONSIAM／SOOKSIAM＋河岸聖誕燈飾',desc:'逛街、晚餐、拍照；燈光表演以現場公告為準。',emoji:'🌟',place:'ICONSIAM Bangkok'},
+      {time:'約20:00',title:'全家返回 Sindhorn Midtown',desc:'爸爸陪孩子休息。',emoji:'🏨',place:'Sindhorn Midtown Hotel Bangkok'},
+      {time:'夜間・待預約',title:'DIORA Langsuan 媽媽按摩',desc:'依實際預約調整；若太晚回飯店，須更改按摩時段。',emoji:'💆',place:'DIORA Langsuan Bangkok'}
     ]},
-    {date:'12/26',weekday:'六',short:'河畔',title:'脆皮豬、恐龍與河畔晚風',subtitle:'Mr. Joe · Jurassic World · Asiatique',tone:'medium',toneLabel:'午後河畔散步',illustration:'🦖',intro:'把同區域景點放同一天；恐龍若太刺激可直接跳過，只逛河畔夜市。',events:[
-      {time:'09:00',title:'自由早餐／飯店泳池',desc:'房價不含早餐；可買外帶、簡單吃，或視體力保留游泳時間。',emoji:'🏊'},
-      {time:'11:30',title:'Mr. Joe 脆皮豬',desc:'313/7 Thanon Chan；招牌脆皮豬與胡椒粿汁，安排在中午。',emoji:'🍖',place:'Kuay Jab Mr Joe 313/7 Thanon Chan Bangkok'},
-      {time:'13:00–14:30',title:'Sarnies Bangkok（可選）或直接去 Asiatique',desc:'若想看 Charoen Krung 老宅咖啡廳，可去 Sarnies 喝咖啡、吃甜點；若孩子累了，直接前往 Asiatique 休息，不硬塞。',emoji:'☕',place:'Sarnies Bangkok 101 103 Charoen Krung 44 Bangkok',optional:true},
-      {time:'15:00',title:'Jurassic World: The Experience',desc:'預估約 60 分鐘，確認是否適合怕大聲音的小愛。',emoji:'🦕',place:'Jurassic World The Experience Bangkok',optional:true},
-      {time:'16:30',title:'Asiatique 河濱夜市',desc:'紀念品、晚餐與摩天輪；約 19:00 返飯店。',emoji:'🎡',place:'Asiatique The Riverfront Bangkok'},
-      {time:'候補',title:'洽圖洽週末市集',desc:'若取消恐龍與河濱日，可改上午逛手作與包包，下午回飯店休息；不和原行程硬塞。',emoji:'🛍️',place:'Chatuchak Weekend Market Bangkok',optional:true}
+    {date:'12/26',weekday:'六',short:'寶可夢',title:'ROAST、寶可夢、侏羅紀與河畔',subtitle:'CentralWorld · Pokémon · Jurassic World · Asiatique',tone:'medium',toneLabel:'親子雙主題',illustration:'🦖',intro:'先確認 CentralWorld 六樓 Pokémon Center 的當日入場方式，安排 ROAST 早午餐，再前往 Asiatique 參加侏羅紀體驗並逛夜市。',events:[
+      {time:'08:00–08:30',title:'CentralWorld 寶可夢入場確認',desc:'依官方當日分流與整理券規定；現場確認領取地點及每位孩童入場方式。',emoji:'⚡',place:'Pokemon Center Bangkok CentralWorld'},
+      {time:'10:00',title:'ROAST CentralWorld 早午餐',desc:'如果寶可夢分到早場，先入場再用餐。',emoji:'🥞',place:'ROAST CentralWorld Bangkok'},
+      {time:'依整理券',title:'Pokémon Center BANGKOK（6F）',desc:'依現場指定時間入場；若等待較久，再決定侏羅紀票券時段。',emoji:'⚡',place:'Pokemon Center Bangkok CentralWorld'},
+      {time:'約13:30–15:30',title:'前往 Asiatique',desc:'車程依路況，孩子可在車上休息。',emoji:'🚗',place:'Asiatique The Riverfront Bangkok'},
+      {time:'下午',title:'Jurassic World: The Experience',desc:'依寶可夢結束時間確認入場票券與場次；怕聲光的小孩可跳過。',emoji:'🦕',place:'Jurassic World The Experience Bangkok',optional:true},
+      {time:'16:30–19:30',title:'Asiatique 河畔夜市',desc:'晚餐、散步、摩天輪，累了提早返回飯店。',emoji:'🎡',place:'Asiatique The Riverfront Bangkok'}
     ]},
     {date:'12/27',weekday:'日',short:'回家',title:'裝滿回憶，慢慢回家',subtitle:'早餐 · 退房 · BKK 機場',tone:'easy',toneLabel:'輕鬆回程',illustration:'✈️',intro:'不安排景點，交通抓寬鬆，早點到機場準備回台灣。',events:[
       {time:'08:00–09:30',title:'飯店早餐（可選加購）／整理行李',desc:'唯一考慮加購飯店早餐的一天；Bangkok’78 官網公布每日 06:30～11:00 提供早餐，價格及兒童收費依訂房與現場規定確認。',emoji:'🧳'},
@@ -54,8 +53,7 @@ window.EQ_TRIP = {
     {name:'Mr. Joe 脆皮豬',category:'food',emoji:'🍖',tag:'必吃',desc:'313/7 Thanon Chan；招牌脆皮豬與胡椒粿汁。',query:'Kuay Jab Mr Joe 313/7 Thanon Chan Bangkok',day:'12/26'},
     {name:'Siam Discovery · ODS',category:'shop',emoji:'🎨',tag:'泰國設計',desc:'有質感的文創、選物、生活雜貨；和 Siam Square 一起逛。',query:'Siam Discovery Bangkok',day:'12/25'},
     {name:'Siam Square · Gentlewoman',category:'shop',emoji:'👜',tag:'包包鞋子',desc:'泰國設計服飾、托特包、鞋子與特色小店。',query:'Siam Square Bangkok',day:'12/25'},
-    {name:'One Bangkok 聖誕市集',category:'shop',emoji:'🎁',tag:'聖誕限定',desc:'晚間燈飾與手作攤位；行前再確認活動與開放時間。',query:'One Bangkok',day:'12/25'},
-    {name:'ICONSIAM 河畔',category:'shop',emoji:'✨',tag:'聖誕替代',desc:'漂亮河景與百貨燈飾；可取代 One Bangkok，不同晚都去才輕鬆。',query:'ICONSIAM Bangkok',day:'候補'},
+    {name:'ICONSIAM 河畔',category:'shop',emoji:'✨',tag:'12/25 河岸聖誕',desc:'Siam 後直接前往 ICONSIAM，逛 SOOKSIAM 與河岸燈飾。',query:'ICONSIAM Bangkok',day:'12/25'},
     {name:'Asiatique 河濱夜市',category:'shop',emoji:'🎡',tag:'親子夜市',desc:'河畔散步、摩天輪與紀念品；和 Jurassic World 同區域。',query:'Asiatique The Riverfront Bangkok',day:'12/26'},
     {name:'Chatuchak 洽圖洽市集',category:'shop',emoji:'🧺',tag:'候補',desc:'週末尋寶、手作與包包；天熱人多，取代河畔日而非加塞。',query:'Chatuchak Weekend Market Bangkok',day:'候補'},
     {name:'Sanji Matcha Bar',category:'matcha',emoji:'🍵',tag:'抹茶拿鐵',desc:'CentralWorld 3 樓附近，第一天順路喝。',query:'Sanji Matcha Bar CentralWorld Bangkok',day:'12/23'},
@@ -66,6 +64,7 @@ window.EQ_TRIP = {
     {name:'Eathai · Central Embassy',category:'food',emoji:'🍛',tag:'12/24 晚餐候補',desc:'室內泰國美食街，適合孩子想吃不同餐點時；精神好再出門。',query:'Eathai Central Embassy Bangkok',day:'候補'},
     {name:'ROAST CentralWorld',category:'food',emoji:'☕',tag:'西式料理候補',desc:'妳收藏 ROAST 的市中心分店，不必專程到 Thonglor。',query:'ROAST CentralWorld Bangkok',day:'候補'},
     {name:'Sarnies Bangkok',category:'food',emoji:'☕',tag:'12/26 可選',desc:'Charoen Krung 老宅咖啡廳，12/26 只當咖啡甜點候補，不影響脆皮豬和恐龍行程。',query:'Sarnies Bangkok Charoen Krung 44',day:'候補'},
+    {name:'Pokémon Center BANGKOK',category:'shop',emoji:'⚡',tag:'12/26',desc:'CentralWorld 6F，先確認入場分流／整理券，搭配 ROAST 早午餐。',query:'Pokemon Center Bangkok CentralWorld',day:'12/26'},
     {name:'Perception Blind Massage',category:'relax',emoji:'🌿',tag:'CP 值候補',desc:'若想找更平價的足部按摩可比較療程與分店位置。',query:'Perception Blind Massage Bangkok',day:'候補',url:'https://perceptionblindmassage.com/'},
     {name:'Copper Beyond Buffet',category:'food',emoji:'🍽️',tag:'需預約 · 可選',desc:'Gaysorn Amarin 分店。若確定吃，取代 12/25 午餐，不額外加塞。',query:'Copper Beyond Buffet Gaysorn Amarin Bangkok',day:'候補',url:'https://linktr.ee/copperbeyondbuffet'},
     {name:'Jurassic World: The Experience',category:'play',emoji:'🦖',tag:'可選',desc:'Asiatique 沉浸式恐龍體驗，可能有吼叫和強烈聲光；先評估小愛接受度。',query:'Jurassic World The Experience Bangkok',day:'12/26'}
@@ -78,6 +77,5 @@ window.EQ_TRIP = {
     {title:'決定是否預約 Copper Buffet',note:'若要吃則替換船麵午餐；確認兒童身高收費'},
     {title:'確認 BKK 機場接送',note:'12/23 接機、12/27 送機'},
     {title:'請飯店備註 2 位兒童同行',note:'保留訂房經理確認免費共床的 Email'},
-    {title:'查詢聖誕市集最新公告',note:'One Bangkok、CentralWorld、ICONSIAM'}
   ]
 };
