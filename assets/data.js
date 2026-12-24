@@ -29,10 +29,9 @@ window.EQ_TRIP = {
       {time:'約20:00',title:'全家返回 Sindhorn Midtown',desc:'爸爸陪孩子休息。',emoji:'🏨',place:'Sindhorn Midtown Hotel Bangkok'},
       {time:'夜間・待預約',title:'DIORA Langsuan 媽媽按摩',desc:'依實際預約調整；若太晚回飯店，須更改按摩時段。',emoji:'💆',place:'DIORA Langsuan Bangkok'}
     ]},
-    {date:'12/26',weekday:'六',short:'寶可夢',title:'ROAST、寶可夢、侏羅紀與河畔',subtitle:'CentralWorld · Pokémon · Jurassic World · Asiatique',tone:'medium',toneLabel:'親子雙主題',illustration:'🦖',intro:'先確認 CentralWorld 六樓 Pokémon Center 的當日入場方式，安排 ROAST 早午餐，再前往 Asiatique 參加侏羅紀體驗並逛夜市。',events:[
-      {time:'08:00–08:30',title:'CentralWorld 寶可夢入場確認',desc:'依官方當日分流與整理券規定；現場確認領取地點及每位孩童入場方式。',emoji:'⚡',place:'Pokemon Center Bangkok CentralWorld'},
-      {time:'10:00',title:'ROAST CentralWorld 早午餐',desc:'如果寶可夢分到早場，先入場再用餐。',emoji:'🥞',place:'ROAST CentralWorld Bangkok'},
-      {time:'依整理券',title:'Pokémon Center BANGKOK（6F）',desc:'依現場指定時間入場；若等待較久，再決定侏羅紀票券時段。',emoji:'⚡',place:'Pokemon Center Bangkok CentralWorld'},
+    {date:'12/26',weekday:'六',short:'寶可夢',title:'ROAST、寶可夢、侏羅紀與河畔',subtitle:'CentralWorld · Pokémon · Jurassic World · Asiatique',tone:'medium',toneLabel:'親子雙主題',illustration:'🦖',intro:'10:00 先在 CentralWorld 的 ROAST 吃早午餐，餐後前往六樓 Pokémon Center；若現場需要整理券或分時入場，以工作人員指示為準。接著前往 Asiatique 參加侏羅紀體驗並逛夜市。',events:[
+      {time:'10:00–11:00',title:'ROAST CentralWorld 早午餐',desc:'先在 ROAST 吃早餐。若現場看到寶可夢排隊或領整理券公告，可先詢問工作人員，但不用預先排 08:00。',emoji:'🥞',place:'ROAST CentralWorld Bangkok'},
+      {time:'11:00 起',title:'Pokémon Center BANGKOK（CentralWorld 6F）',desc:'吃完 ROAST 再去六樓；若仍採整理券或分時入場，依現場時段安排，不保證直接入場。',emoji:'⚡',place:'Pokemon Center Bangkok CentralWorld'},
       {time:'約13:30–15:30',title:'前往 Asiatique',desc:'車程依路況，孩子可在車上休息。',emoji:'🚗',place:'Asiatique The Riverfront Bangkok'},
       {time:'下午',title:'Jurassic World: The Experience',desc:'依寶可夢結束時間確認入場票券與場次；怕聲光的小孩可跳過。',emoji:'🦕',place:'Jurassic World The Experience Bangkok',optional:true},
       {time:'16:30–19:30',title:'Asiatique 河畔夜市',desc:'晚餐、散步、摩天輪，累了提早返回飯店。',emoji:'🎡',place:'Asiatique The Riverfront Bangkok'}
@@ -64,7 +63,7 @@ window.EQ_TRIP = {
     {name:'Eathai · Central Embassy',category:'food',emoji:'🍛',tag:'12/24 晚餐候補',desc:'室內泰國美食街，適合孩子想吃不同餐點時；精神好再出門。',query:'Eathai Central Embassy Bangkok',day:'候補'},
     {name:'ROAST CentralWorld',category:'food',emoji:'☕',tag:'西式料理候補',desc:'妳收藏 ROAST 的市中心分店，不必專程到 Thonglor。',query:'ROAST CentralWorld Bangkok',day:'候補'},
     {name:'Sarnies Bangkok',category:'food',emoji:'☕',tag:'12/26 可選',desc:'Charoen Krung 老宅咖啡廳，12/26 只當咖啡甜點候補，不影響脆皮豬和恐龍行程。',query:'Sarnies Bangkok Charoen Krung 44',day:'候補'},
-    {name:'Pokémon Center BANGKOK',category:'shop',emoji:'⚡',tag:'12/26',desc:'CentralWorld 6F，先確認入場分流／整理券，搭配 ROAST 早午餐。',query:'Pokemon Center Bangkok CentralWorld',day:'12/26'},
+    {name:'Pokémon Center BANGKOK',category:'shop',emoji:'⚡',tag:'12/26 ROAST 後',desc:'CentralWorld 6F，10:00 先吃 ROAST 早午餐，之後上六樓；如需整理券依現場規定。',query:'Pokemon Center Bangkok CentralWorld',day:'12/26'},
     {name:'Perception Blind Massage',category:'relax',emoji:'🌿',tag:'CP 值候補',desc:'若想找更平價的足部按摩可比較療程與分店位置。',query:'Perception Blind Massage Bangkok',day:'候補',url:'https://perceptionblindmassage.com/'},
     {name:'Copper Beyond Buffet',category:'food',emoji:'🍽️',tag:'需預約 · 可選',desc:'Gaysorn Amarin 分店。若確定吃，取代 12/25 午餐，不額外加塞。',query:'Copper Beyond Buffet Gaysorn Amarin Bangkok',day:'候補',url:'https://linktr.ee/copperbeyondbuffet'},
     {name:'Jurassic World: The Experience',category:'play',emoji:'🦖',tag:'可選',desc:'Asiatique 沉浸式恐龍體驗，可能有吼叫和強烈聲光；先評估小愛接受度。',query:'Jurassic World The Experience Bangkok',day:'12/26'}
