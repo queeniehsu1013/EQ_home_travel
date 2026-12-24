@@ -10,7 +10,6 @@ const places={
  noodles:'Baan Kuay Tiew Ruathong, 1/7 Thanon Ratchawithi, Bangkok, Thailand',
  siam:'Siam Discovery, Bangkok, Thailand',
  diora:'DIORA Langsuan, 36 Soi Langsuan, Bangkok, Thailand',
- one:'One Bangkok, Bangkok, Thailand',
  iconsiam:'ICONSIAM, Bangkok, Thailand',
  joe:'Kuay Jab Mr Joe, 313/7 Thanon Chan, Bangkok, Thailand',
  asiatique:'Asiatique The Riverfront, Bangkok, Thailand',
@@ -37,26 +36,18 @@ const days=[
   {a:'hotel',b:'eathai',name:'18:30 晚餐候補：Eathai Central Embassy',mode:'driving',icon:'🍛',label:'Grab',time:'約 10–25 分鐘',note:'室內泰國料理選擇多，也適合買小點心。'},
   {a:'hotel',b:'roast',name:'晚餐候補：ROAST CentralWorld',mode:'walking',icon:'☕',label:'步行',time:'約 12–18 分鐘',note:'想吃西式早午餐風格料理時可選，無需去 Thonglor。'}
  ]},
- {title:'12/25（五）｜船麵 → Siam → 飯店休息 → 聖誕市集 → 晚上按摩',subtitle:'下午全家回飯店休息，逛完 One Bangkok 後媽媽再去 DIORA',legs:[
-  {a:'hotel',b:'noodles',name:'飯店 → 船麵',mode:'driving',icon:'🚗',label:'Grab',time:'約 20–45 分鐘',note:'勝利紀念碑附近；小孩一同前往。'},
-  {a:'noodles',b:'siam',name:'船麵 → Siam Discovery',mode:'transit',icon:'🚆',label:'BTS 三站＋步行',time:'約 20–35 分鐘',note:'Victory Monument 往 Kheha 方向到 Siam，再步行逛街。'},
-  {a:'siam',b:'hotel',name:'Siam → 飯店（15:30小休息）',mode:'transit',icon:'🚆',label:'BTS 一站＋步行',time:'約 15–25 分鐘',note:'Siam → Chit Lom；回飯店喝水休息。'},
-  {a:'hotel',b:'one',name:'飯店 → One Bangkok 聖誕市集',mode:'driving',icon:'🚗',label:'Grab',time:'約 15–35 分鐘',note:'全家 17:00 左右出發，逛市集和吃晚餐。'},
-  {a:'one',b:'hotel',name:'One Bangkok → 飯店（全家）',mode:'driving',icon:'🚗',label:'Grab',time:'約 15–35 分鐘',note:'預計 19:30–20:00 回到飯店，爸爸陪孩子洗澡睡覺。'},
-  {a:'hotel',b:'diora',name:'飯店 → DIORA（媽媽20:30預約）',mode:'walking',icon:'🚶',label:'步行',time:'約 10–20 分鐘',note:'預約 20:30～22:00 的 90 分鐘療程；須確認空位。'},
-  {a:'diora',b:'hotel',name:'DIORA → 飯店',mode:'walking',icon:'🚶',label:'步行／短程叫車',time:'約 10–20 分鐘',note:'媽媽按摩後夜間回飯店。'}
- ],alternate:[
-  {a:'hotel',b:'iconsiam',name:'替換 One Bangkok：ICONSIAM',mode:'driving',icon:'🚗',label:'Grab',time:'約 25–55 分鐘',note:'要趕上晚間按摩，需早點返回。'},
-  {a:'hotel',b:'copper',name:'Copper Buffet 可替換午餐',mode:'walking',icon:'🚶',label:'步行',time:'約 10–20 分鐘',note:'需預約，只取代一餐，別額外加塞。'}
+ {title:'12/25（五）｜船麵 → Siam → ICONSIAM → 飯店 → DIORA',subtitle:'下午不回飯店，取消聖誕市集安排',legs:[
+  {a:'hotel',b:'noodles',name:'飯店 → 船麵',mode:'driving',icon:'🚗',label:'Grab',time:'約20–45分鐘',note:'勝利紀念碑附近。'},
+  {a:'noodles',b:'siam',name:'船麵 → Siam Discovery',mode:'transit',icon:'🚆',label:'BTS＋步行',time:'約20–35分鐘',note:'Victory Monument 到 Siam。'},
+  {a:'siam',b:'iconsiam',name:'Siam → ICONSIAM',mode:'driving',icon:'🚗',label:'Grab／BTS轉船',time:'約25–60分鐘',note:'下午從 Siam 直達河岸，安排 SOOKSIAM 和聖誕燈飾。'},
+  {a:'iconsiam',b:'hotel',name:'ICONSIAM → 飯店',mode:'driving',icon:'🚗',label:'Grab',time:'約30–70分鐘',note:'依 DIORA 實際預約時段調整返程。'},
+  {a:'hotel',b:'diora',name:'飯店 → DIORA',mode:'walking',icon:'🚶',label:'步行',time:'約10–20分鐘',note:'媽媽夜間按摩；時段需預約確認。'}
  ]},
- {title:'12/26（六）｜脆皮豬 → 河濱恐龍／夜市',subtitle:'兩個主要景點同區域，直接叫車最輕鬆',legs:[
-  {a:'hotel',b:'joe',name:'飯店 → Mr. Joe 脆皮豬',mode:'driving',icon:'🚗',label:'Grab',time:'約 25–55 分鐘',note:'前往 Thanon Chan 的指定地址，午餐時段留意塞車。'},
-  {a:'joe',b:'asiatique',name:'Mr. Joe → Asiatique',mode:'driving',icon:'🚗',label:'Grab',time:'約 10–25 分鐘',note:'到河濱後留時間坐著休息、吃點心；不必急著進恐龍體驗。'},
-  {a:'asiatique',b:'jurassic',name:'Asiatique → Jurassic World',mode:'walking',icon:'🚶',label:'園區內步行',time:'約 3–10 分鐘',note:'就在 Asiatique 園區內，依預約入場時間報到；不參加恐龍也能直接逛夜市。'},
-  {a:'asiatique',b:'hotel',name:'Asiatique → 飯店',mode:'driving',icon:'🚗',label:'Grab（推薦）',time:'約 25–60 分鐘',note:'帶兩個小孩、晚餐後直接回飯店最省體力。'}
- ],alternate:[
-  {a:'asiatique',b:'sathorn',name:'想體驗搭船：Asiatique → Sathorn Pier',mode:'transit',icon:'⛴️',label:'免費接駁船（16:00 後）',time:'船程及候船約 20–45 分鐘',note:'官方公告約 16:00–23:30、25–30 分鐘一班；到 Sathorn Pier 後可步行至 BTS Saphan Taksin，再轉車到 Chit Lom。上船前核對當天船班。'},
-  {a:'hotel',b:'chatuchak',name:'若整天改逛洽圖洽週末市集',mode:'transit',icon:'🚆',label:'BTS／Grab',time:'約 35–60 分鐘',note:'僅作為取代河濱日的方案，不與 Mr. Joe、Jurassic World 同天全塞。'}
+ {title:'12/26（六）｜CentralWorld 寶可夢／ROAST → Jurassic World → Asiatique',subtitle:'先確定寶可夢分流時段，再接侏羅紀及河畔晚餐',legs:[
+  {a:'hotel',b:'central',name:'飯店 → CentralWorld',mode:'walking',icon:'🚶',label:'步行',time:'約12–18分鐘',note:'提早確認 Pokémon Center 六樓入場整理券。'},
+  {a:'central',b:'asiatique',name:'CentralWorld → Asiatique',mode:'driving',icon:'🚗',label:'Grab',time:'約30–60分鐘',note:'依寶可夢實際入場時間調整出發。'},
+  {a:'asiatique',b:'jurassic',name:'Asiatique → Jurassic World',mode:'walking',icon:'🚶',label:'園區內步行',time:'約3–10分鐘',note:'確認入場票券時間。'},
+  {a:'asiatique',b:'hotel',name:'Asiatique → 飯店',mode:'driving',icon:'🚗',label:'Grab',time:'約25–60分鐘',note:'晚餐後直接回飯店。'}
  ]},
  {title:'12/27（日）｜飯店 → BKK 機場',subtitle:'返台日不排景點，預留國際線報到緩衝',legs:[
   {a:'hotel',b:'airport',name:'Sindhorn Midtown → BKK 機場',mode:'driving',icon:'🚗',label:'預約接送／Grab',time:'約 45–90 分鐘',note:'16:05 起飛，以 13:00 左右抵達機場為目標。建議 11:00 左右離飯店，依當日交通再提前。'}
